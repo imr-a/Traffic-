@@ -74,8 +74,7 @@ violations/
 *.mkv
 *.webm
 
-# Nested third-party cloned git repos (avoid broken gitlinks)
-indian-number-plate-recognition/
+# Nested third-party cloned git repo (avoid broken gitlink)
 unified_traffic_ai/AI-Traffic-Monitoring/anpr_reference/
 
 # Large ML model weights (stay local on disk; exceeds GitHub limits without Git LFS)
