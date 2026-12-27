@@ -1,0 +1,8 @@
+# Downloaded training data and model outputs are reproducible, not source code.
+data/datasets/
+backend/runs/
+backend/violations/images/anpr_source_*
+backend/violations/images/plate_*
+backend/data/plate_crops/
+backend/violations/plate_crops/
+node_modules

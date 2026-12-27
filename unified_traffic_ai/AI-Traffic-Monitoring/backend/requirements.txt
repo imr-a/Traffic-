@@ -1,0 +1,27 @@
+Flask>=3.0,<4
+Flask-Cors>=4.0,<5
+Flask-SQLAlchemy>=3.1,<4
+Flask-Migrate>=4.0,<5
+PyJWT>=2.8,<3
+python-dotenv>=1.0,<2
+firebase-admin>=6.6,<7
+# Current Python releases need NumPy 2.x and an OpenCV wheel that supports them.
+numpy>=2.1,<3
+opencv-python>=4.11,<5
+# Ultralytics installs the matching PyTorch build for the active platform.
+ultralytics>=8.3.0
+Werkzeug>=3.0,<4
+SQLAlchemy>=2.0,<3
+PyYAML>=6.0,<7
+reportlab>=4.4,<5
+# Bundles an FFmpeg executable so annotated MP4 files are browser-playable.
+imageio-ffmpeg>=0.6,<1
+google-auth>=2.0
+# Optional research/demo Indian ANPR pipeline (non-commercial model weights).
+transformers>=4.45,<5
+sentencepiece>=0.2,<1
+huggingface_hub>=0.26,<1
+pandas>=2.2,<3
+pillow>=10,<12
+easyocr>=1.7,<2
+

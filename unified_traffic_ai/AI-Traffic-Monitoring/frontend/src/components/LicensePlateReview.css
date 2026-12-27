@@ -1,0 +1,27 @@
+.plate-review-panel{padding:19px;border:1px solid var(--border-color);border-radius:17px;background:var(--bg-card);box-shadow:0 14px 30px var(--shadow-color)}
+.plate-review-panel .evidence-kicker{display:block;margin:0 0 7px;color:#78a8ff;font-size:.67rem;font-weight:900;letter-spacing:.13em}
+.upload-sidebar .latest-plate-review-panel{margin-top:20px}
+.plate-review-panel h2{margin:8px 0 16px;font-size:1.05rem}
+.plate-review-panel>p{margin:8px 0 0;color:var(--text-secondary);font-size:.72rem}
+.plate-review-panel>small{display:block;margin-top:5px;color:#a8c4ff;font-size:.66rem}
+.plate-review-record{display:grid;gap:4px;margin-top:9px;padding:10px;border:1px solid var(--border-color);border-radius:9px;background:var(--bg-app)}
+.plate-review-record strong{font-size:.7rem}
+.plate-review-record span,.plate-review-record a{color:var(--text-secondary);font-size:.65rem}
+.plate-review-record a{width:max-content;color:#60a5fa;font-weight:800;text-decoration:none}
+.plate-editor{display:grid;gap:9px;margin-top:14px}
+.plate-editor>input{width:100%;padding:10px;border:1px solid var(--border-color);border-radius:8px;color:var(--text-primary);background:var(--bg-app);font:700 .76rem ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.06em}
+.plate-editor label{display:flex;align-items:center;gap:7px;color:var(--text-secondary);font-size:.66rem}
+.plate-editor button{padding:10px;border:0;border-radius:8px;background:#2563eb;color:#fff;font:800 .7rem inherit;cursor:pointer}
+.plate-editor button:disabled{opacity:.65;cursor:wait}
+.plate-editor .secondary-action{border:1px solid #385177;color:#d7e7ff;background:transparent}
+.plate-editor .ocr-upload{display:grid;gap:6px;align-items:initial}
+.ocr-upload input{padding:8px;color:var(--text-primary);font-size:.68rem}
+.ocr-message,.plate-action-error{font-size:.66rem;line-height:1.45}
+.ocr-message{color:#9cc6ff}
+.ocr-help{color:var(--text-secondary);font-size:.64rem;line-height:1.4;overflow-wrap:anywhere}
+.plate-action-error{color:#fda4af}
+.plate-readonly{margin-top:13px;padding:9px;border-radius:8px;background:rgba(33,74,143,.14);color:#a8c4ff;font-size:.67rem}
+.anpr-mode{display:grid;gap:4px;margin-top:15px;padding-top:13px;border-top:1px solid var(--border-color)}
+.anpr-mode strong{margin-top:4px;color:var(--text-primary);font-size:.68rem}
+.anpr-mode span,.anpr-mode small{color:var(--text-secondary);font-size:.64rem;line-height:1.4}
+.anpr-mode small{color:#93a8c2}

@@ -1,0 +1,106 @@
+# ============================
+# Python / Backend
+# ============================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ============================
+# Node / Vite Frontend
+# ============================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================
+# Secrets & Environment Files
+# ============================
+.env
+.env.*
+!.env.example
+firebase-service-account*.json
+*service-account*.json
+*.pem
+*.key
+
+# ============================
+# Database & Runtime State
+# ============================
+instance/
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.db-journal
+
+# ============================
+# Uploaded Media, Datasets, Evidence & Generated Outputs
+# ============================
+uploads/
+outputs/
+runs/
+reports/
+unified_traffic_ai/data/
+data/datasets/
+data/plate_crops/
+data/unified/
+violations/
+**/backend/data/
+**/backend/violations/
+**/backend/uploads/
+**/backend/reports/
+**/backend/runs/
+**/backend/instance/
+**/demo_detect_track_vehicles/test_videos/
+
+# Ignore large media files in workspace
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Nested third-party cloned git repos (avoid broken gitlinks)
+indian-number-plate-recognition/
+unified_traffic_ai/AI-Traffic-Monitoring/anpr_reference/
+
+# Large ML model weights (stay local on disk; exceeds GitHub limits without Git LFS)
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.engine
+*.bin
+
+# ============================
+# Server Logs
+# ============================
+*.log
+backend-server.*.log
+frontend-server.*.log
+backend.start*.log
+
+# ============================
+# OS & Editor Files
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
