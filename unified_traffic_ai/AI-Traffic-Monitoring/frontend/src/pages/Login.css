@@ -17,8 +17,8 @@
   flex-direction: column;
   justify-content: space-between;
   color: #fff;
-  background: linear-gradient(142deg, #071636 0%, #0e3072 52%, #091d42 100%);
-  border-right: 1px solid rgba(56, 189, 248, 0.28);
+  background: linear-gradient(145deg, #050914 0%, #0A1633 54%, #060D20 100%);
+  border-right: 1px solid rgba(245, 158, 11, 0.24);
 }
 
 /* Animated SVG Road Map Layer */
@@ -39,9 +39,10 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 62% 38%, rgba(57, 139, 255, 0.2) 0%, transparent 56%),
-    linear-gradient(90deg, rgba(6, 16, 40, 0.72) 0%, rgba(10, 34, 82, 0.36) 52%, rgba(7, 16, 38, 0.32) 100%),
-    linear-gradient(180deg, rgba(7, 14, 34, 0.42) 0%, transparent 24%, transparent 74%, rgba(7, 14, 34, 0.7) 100%);
+    radial-gradient(circle at 60% 52%, rgba(245, 158, 11, 0.16) 0%, transparent 48%),
+    radial-gradient(circle at 28% 22%, rgba(57, 139, 255, 0.12) 0%, transparent 50%),
+    linear-gradient(90deg, rgba(5, 9, 20, 0.78) 0%, rgba(10, 22, 51, 0.42) 52%, rgba(5, 9, 20, 0.36) 100%),
+    linear-gradient(180deg, rgba(5, 9, 20, 0.48) 0%, transparent 24%, transparent 74%, rgba(5, 9, 20, 0.76) 100%);
 }
 
 /* Smooth glowing traffic flow animations */
@@ -137,10 +138,10 @@
 .visual-disclosure {
   padding: 4px 10px;
   border-radius: 999px;
-  border: 1px solid rgba(56, 189, 248, 0.25);
-  background: rgba(7, 11, 22, 0.6);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  background: rgba(5, 9, 20, 0.65);
   backdrop-filter: blur(8px);
-  color: #94A3B8;
+  color: #cbd5e1;
   font-size: 0.62rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   letter-spacing: 0.04em;
@@ -162,7 +163,7 @@
   align-items: center;
   gap: 7px;
   margin: 0 0 11px;
-  color: #06D6E8;
+  color: #FBBF24;
   font-size: 0.66rem;
   font-weight: 800;
   letter-spacing: 0.14em;
@@ -173,8 +174,8 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #10B981;
-  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+  background: #F59E0B;
+  box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.22);
 }
 
 .login-copy h1 {
@@ -187,7 +188,7 @@
 
 .login-copy h1 em {
   font-style: normal;
-  background: linear-gradient(90deg, #38BDF8 0%, #60A5FA 100%);
+  background: linear-gradient(90deg, #FDE68A 0%, #F59E0B 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -213,10 +214,10 @@
 .hud-tile {
   padding: 12px 13px;
   border-radius: 13px;
-  border: 1px solid rgba(56, 189, 248, 0.28);
-  background: rgba(7, 15, 32, 0.72);
+  border: 1px solid rgba(245, 158, 11, 0.24);
+  background: rgba(6, 12, 28, 0.78);
   backdrop-filter: blur(12px);
-  box-shadow: 0 10px 26px rgba(2, 6, 23, 0.35);
+  box-shadow: 0 10px 26px rgba(2, 6, 23, 0.42);
 }
 
 .hud-tile small {
