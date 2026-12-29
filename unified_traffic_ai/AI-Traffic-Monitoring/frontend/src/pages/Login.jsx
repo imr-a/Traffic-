@@ -196,7 +196,7 @@ function AnimatedTrafficBackdrop({ onlineCams, totalCams }) {
             <circle r="6" fill={cam1Online ? '#10B981' : '#F43F5E'} stroke="#071229" strokeWidth="2" />
             <text x="14" y="4" fill="#cbd5e1" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="700">CAM-01</text>
           </g>
-          <g transform="translate(340, 345)">
+          <g transform="translate(505, 438)">
             <circle r="16" fill={cam2Online ? 'rgba(16,185,129,0.16)' : 'rgba(244,63,94,0.16)'} className="cam-ring-pulse delay-1" />
             <circle r="5.5" fill={cam2Online ? '#10B981' : '#F43F5E'} stroke="#071229" strokeWidth="2" />
             <text x="12" y="4" fill="#cbd5e1" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="700">CAM-02</text>
@@ -330,6 +330,10 @@ export default function Login() {
       } else if (firebaseCode === 'auth/unauthorized-domain') {
         const host = typeof window !== 'undefined' ? window.location.hostname : 'this domain';
         setError(`Domain "${host}" is not authorized in Firebase. Add "${host}" in Firebase Console → Authentication → Settings → Authorized domains.`);
+      } else if (firebaseCode === 'auth/popup-closed-by-user') {
+        setError('Google sign-in was cancelled before completing. Please try again and keep the popup open until sign-in finishes.');
+      } else if (firebaseCode === 'auth/popup-blocked') {
+        setError('Popup was blocked by the browser. Allow popups for this site and try again.');
       } else {
         setError(requestError.response?.data?.error || requestError.message || 'Google sign-in could not be completed.');
       }

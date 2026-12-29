@@ -17,8 +17,8 @@
   flex-direction: column;
   justify-content: space-between;
   color: #fff;
-  background: linear-gradient(142deg, #071229 0%, #0b2048 52%, #08152f 100%);
-  border-right: 1px solid rgba(37, 54, 82, 0.8);
+  background: linear-gradient(142deg, #071636 0%, #0e3072 52%, #091d42 100%);
+  border-right: 1px solid rgba(56, 189, 248, 0.28);
 }
 
 /* Animated SVG Road Map Layer */
@@ -39,8 +39,9 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(7, 11, 22, 0.82) 0%, rgba(7, 18, 41, 0.56) 52%, rgba(7, 11, 22, 0.42) 100%),
-    linear-gradient(180deg, rgba(7, 11, 22, 0.55) 0%, transparent 25%, transparent 72%, rgba(7, 11, 22, 0.82) 100%);
+    radial-gradient(circle at 62% 38%, rgba(57, 139, 255, 0.2) 0%, transparent 56%),
+    linear-gradient(90deg, rgba(6, 16, 40, 0.72) 0%, rgba(10, 34, 82, 0.36) 52%, rgba(7, 16, 38, 0.32) 100%),
+    linear-gradient(180deg, rgba(7, 14, 34, 0.42) 0%, transparent 24%, transparent 74%, rgba(7, 14, 34, 0.7) 100%);
 }
 
 /* Smooth glowing traffic flow animations */
@@ -186,7 +187,7 @@
 
 .login-copy h1 em {
   font-style: normal;
-  background: linear-gradient(90deg, #bae6fd, #06D6E8);
+  background: linear-gradient(90deg, #38BDF8 0%, #60A5FA 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
