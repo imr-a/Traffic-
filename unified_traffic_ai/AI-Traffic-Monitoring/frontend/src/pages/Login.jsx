@@ -328,7 +328,8 @@ export default function Login() {
       if (firebaseCode === 'auth/configuration-not-found') {
         setError('Google sign-in is not enabled in this Firebase project yet. Enable Firebase Authentication and the Google provider, then try again.');
       } else if (firebaseCode === 'auth/unauthorized-domain') {
-        setError('This local address is not authorized in Firebase. Add localhost and 127.0.0.1 to Firebase Authentication authorized domains.');
+        const host = typeof window !== 'undefined' ? window.location.hostname : 'this domain';
+        setError(`Domain "${host}" is not authorized in Firebase. Add "${host}" in Firebase Console → Authentication → Settings → Authorized domains.`);
       } else {
         setError(requestError.response?.data?.error || requestError.message || 'Google sign-in could not be completed.');
       }
