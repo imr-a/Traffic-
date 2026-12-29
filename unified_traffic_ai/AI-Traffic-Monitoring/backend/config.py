@@ -27,7 +27,8 @@ class Config:
     DEBUG = os.getenv('FLASK_DEBUG', '0').lower() in {'1', 'true', 'yes'}
     MAX_CONTENT_LENGTH = int(os.getenv('MAX_CONTENT_LENGTH', 500 * 1024 * 1024))
     CORS_ORIGINS = [origin.strip() for origin in os.getenv(
-        'CORS_ORIGINS', 'http://localhost:5173,http://127.0.0.1:5173,http://localhost:5174,http://127.0.0.1:5174'
+        'CORS_ORIGINS',
+        'http://localhost:5173,http://127.0.0.1:5173,http://localhost:5174,http://127.0.0.1:5174,https://trafficos-iota.vercel.app'
     ).split(',') if origin.strip()]
     # This local workspace is configured for open Google account access. Set this
     # to Viewer or Operator in a deployed environment to apply least privilege.
